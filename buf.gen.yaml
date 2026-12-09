@@ -2,7 +2,7 @@ version: v1
 plugins:
   - plugin: go
     out: .
-    opt: paths=source_relative
+    opt: module=github.com/bottomhalf/btc-grpc-message
   - plugin: go-grpc
     out: .
-    opt: paths=source_relative
+    opt: module=github.com/bottomhalf/btc-grpc-message
