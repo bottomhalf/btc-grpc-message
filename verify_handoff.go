@@ -5,7 +5,7 @@ import (
 	"log"
 	"time"
 
-	message "github.com/bottomhalf/btc-grpc-shared/genproto/message"
+	message "github.com/bottomhalf/btc-grpc-message/genproto/message"
 
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"

@@ -1,4 +1,4 @@
-module github.com/bottomhalf/btc-grpc-shared
+module github.com/bottomhalf/btc-grpc-message
 
 go 1.25.0
 
