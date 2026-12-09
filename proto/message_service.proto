@@ -11,7 +11,7 @@ service MessageProcessor {
 message WsEventRequest {
   string event = 1;
   bytes payload = 2;
-  string user_id = 3;
+  string userId = 3;
 }
 
 message WsEventResponse {

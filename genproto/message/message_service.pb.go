@@ -25,7 +25,7 @@ type WsEventRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Event         string                 `protobuf:"bytes,1,opt,name=event,proto3" json:"event,omitempty"`
 	Payload       []byte                 `protobuf:"bytes,2,opt,name=payload,proto3" json:"payload,omitempty"`
-	UserId        string                 `protobuf:"bytes,3,opt,name=user_id,json=userId,proto3" json:"user_id,omitempty"`
+	UserId        string                 `protobuf:"bytes,3,opt,name=userId,proto3" json:"userId,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -136,17 +136,12 @@ func (x *WsEventResponse) GetError() string {
 var File_message_service_proto protoreflect.FileDescriptor
 
 const file_message_service_proto_rawDesc = "" +
-	"\n" +
-	"\x15message_service.proto\x12\amessage\"Y\n" +
-	"\x0eWsEventRequest\x12\x14\n" +
-	"\x05event\x18\x01 \x01(\tR\x05event\x12\x18\n" +
-	"\apayload\x18\x02 \x01(\fR\apayload\x12\x17\n" +
-	"\auser_id\x18\x03 \x01(\tR\x06userId\"A\n" +
-	"\x0fWsEventResponse\x12\x18\n" +
-	"\asuccess\x18\x01 \x01(\bR\asuccess\x12\x14\n" +
-	"\x05error\x18\x02 \x01(\tR\x05error2U\n" +
-	"\x10MessageProcessor\x12A\n" +
-	"\fProcessEvent\x12\x17.message.WsEventRequest\x1a\x18.message.WsEventResponseB8Z6github.com/bottomhalf/btc-grpc-shared/genproto/messageb\x06proto3"
+	"\n\x15message_service.proto\x12\x07message\"X\n\x0eWsEventRequest\x12\x14\n\x05event\x18\x01 \x01(" +
+	"\tR\x05event\x12\x18\n\x07payload\x18\x02 \x01(\x0cR\x07payload\x12\x16\n\x06userId\x18\x03 \x01(\tR\x06userId\"A\n\x0fWs" +
+	"EventResponse\x12\x18\n\x07success\x18\x01 \x01(\x08R\x07success\x12\x14\n\x05error\x18\x02 \x01(\tR\x05error2U\n" +
+	"\x10MessageProcessor\x12A\n\x0cProcessEvent\x12\x17.message.WsEventRequest\x1a\x18.mes" +
+	"sage.WsEventResponseB8Z6github.com/bottomhalf/btc-grpc-shared/ge" +
+	"nproto/messageb\x06proto3"
 
 var (
 	file_message_service_proto_rawDescOnce sync.Once
